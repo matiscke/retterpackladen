@@ -2,33 +2,39 @@
 
 ## Project: Retterpackladen — Reserve Parachute Packing Service Management
 
-## Current Phase: Planning
-
-### What we're building
-A business management system for a one-person paragliding reserve parachute packing service. Non-techie operator — must be maintainable without coding skills.
+## Current Phase: Building (Prototyp)
 
 ### Key Decision: Google Workspace
-Build entirely on Google Workspace (free tier). No custom hosting, no web app.
+Build entirely on Google Workspace (free). No custom hosting.
 
-| Need | Tool |
-|------|------|
-| Customer + equipment database | Google Sheets |
-| Repack due date reminders | Apps Script + Gmail |
-| Packing report generation | Google Forms → Apps Script → Docs template → PDF → Gmail |
-| File storage (reports, photos) | Google Drive |
-| Customer communication | Gmail |
+| Bedarf | Tool |
+|--------|------|
+| Kunden- und Gerätedatenbank | Google Sheets |
+| Erinnerungen | Apps Script + Gmail |
+| Prüfbericht | Google Forms → Apps Script → Docs-Vorlage → PDF → Gmail |
+| Ablage | Google Drive |
 
-**Why:** Zero hosting, no maintenance burden, familiar tools, free. Scale (a few hundred repacks/year) fits comfortably within Google's free limits.
+### Repo-Struktur
+- `docs/handbuch.md` — Benutzerdokumentation auf Deutsch
+- `apps-script/Konfiguration.gs` — Einstellungen lesen, Auto-Senden-Schalter
+- `apps-script/Hilfsfunktionen.gs` — Datum, Drive-Ordner, sendeOderEntwurf()
+- `apps-script/Pruefbericht.gs` — Formular-Trigger, PDF-Erstellung, E-Mail
+- `apps-script/Erinnerungen.gs` — Täglicher Trigger, Fälligkeitsprüfung
 
-**Not yet decided:** Tax/invoicing tooling — deferred.
+### Wichtige Entscheidungen
+- **Auto-Senden-Schalter** in Einstellungen-Blatt: „E-Mails automatisch senden" = JA/NEIN
+  - NEIN = Gmail-Entwurf (Packer prüft und sendet manuell)
+  - JA = sofort gesendet
+- Erinnerungen: 60 Tage vor Fälligkeit, täglich 8:00 Uhr geprüft
+- Standard-Prüfintervall: 365 Tage (pro Gerät anpassbar)
+- Alles auf Deutsch (Sheets, Docs, E-Mails, Code-Kommentare)
 
-### Open Questions
-- Exact data fields for packing reports (regulatory requirements? DHV/association standards?)
-- Digital signature requirements on packing reports (liability)
-- GDPR nuance of storing EU customer data in Google — probably fine at this scale but worth a quick check
+### Noch offen / nächste Schritte
+- Google Sheets Workbook tatsächlich anlegen (Blätter, Spalten, Dashboard-Formeln)
+- Google Docs Prüfbericht-Vorlage anlegen
+- Apps Script in Google Sheets einbinden (Script-ID in `Pruefbericht.gs` eintragen)
+- Trigger einrichten (`triggerEinrichten()` einmalig ausführen)
+- Steuerliche Seite (Rechnungsstellung) — bewusst zurückgestellt
 
-### In Progress
-- Detailed planning of Sheets schema, report template, Forms flow, Apps Script automation
-
-### Notes
-- AGENTS.md still references old GTD project — update when project is more defined
+### Nicht entschieden
+- Steuer/Buchhaltung (SevDesk, lexoffice o.ä.) — für später
