@@ -118,15 +118,26 @@ Hier stellst du das System einmalig ein. Diese Werte gelten für alle Berichte u
 
 Nach jeder Prüfung/Packung öffnest du das **Packjob-Formular** (ein Google-Formular, Link ist in den Einstellungen hinterlegt).
 
-Du trägst ein:
-- Kunden-Nr oder Name
-- Ausrüstungs-Nr
-- Datum
-- Befund / Zustand
-- Mängel (falls vorhanden)
-- Durchgeführte Maßnahmen
+Das Formular führt dich durch vier Abschnitte. Je nach Antwort siehst du nur die relevanten Felder:
 
-Das Formular schicken → fertig. Der Rest passiert automatisch.
+**Neukunde mit neuem Gerät** (häufigster Fall beim ersten Kontakt):
+1. „Neuer Kunde?" → Ja → Vorname, Nachname, E-Mail, Telefon eingeben
+2. „Neues Gerät?" → Ja → Hersteller, Modell, Seriennummer eingeben
+3. Packjob-Details: Datum, Befund, Mängel, Maßnahmen
+
+**Bestandskunde, bekanntes Gerät** (Folgeauftrag):
+1. „Neuer Kunde?" → Nein → Kunden-Nr eingeben (z.B. K001)
+2. „Neues Gerät?" → Nein → Ausrüstungs-Nr eingeben (z.B. A001)
+3. Packjob-Details: Datum, Befund, Mängel, Maßnahmen
+
+**Bestandskunde, neues Gerät** (Kunde kauft neue Reserve):
+1. „Neuer Kunde?" → Nein → Kunden-Nr eingeben
+2. „Neues Gerät?" → Ja → Gerätedaten eingeben
+3. Packjob-Details
+
+> **Tipp:** Kunden-Nr und Ausrüstungs-Nr findest du im Dashboard oder in den jeweiligen Blättern der Tabelle.
+
+Das Formular abschicken → fertig. Alles andere passiert automatisch.
 
 ### 2. Was dann automatisch passiert
 
