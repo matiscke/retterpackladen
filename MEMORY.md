@@ -16,6 +16,7 @@ Build entirely on Google Workspace (free). No custom hosting.
 
 ### Repo-Struktur
 - `docs/handbuch.md` — Benutzerdokumentation auf Deutsch
+- `docs/einrichtung.md` — Schritt-für-Schritt Einrichtungsanleitung (für neuen Google-Account)
 - `docs/formular-aufbau.md` — Bauplan für das Google Form (Abschnitte, bedingte Logik)
 - `apps-script/Konfiguration.gs` — Einstellungen lesen, Auto-Senden-Schalter
 - `apps-script/Hilfsfunktionen.gs` — Datum, Drive-Ordner, sendeOderEntwurf()
@@ -37,9 +38,6 @@ Für Demo: eigenen Google-Account anlegen, alles einrichten, Login-Daten teilen.
 Kein separates Setup durch den Empfänger.
 
 ### Noch offen / nächste Schritte
-- Google Sheets Workbook tatsächlich anlegen (Blätter, Spalten, Dashboard-Formeln)
-- Google Docs Prüfbericht-Vorlage anlegen
-- Apps Script in Google Sheets einbinden (BERICHT_VORLAGE_ID in Pruefbericht.gs eintragen)
-- Trigger einrichten: `triggerEinrichten()` einmalig ausführen
-- Einrichtungsanleitung schreiben (docs/einrichtung.md)
+- Prototyp einrichten: Anleitung in docs/einrichtung.md abarbeiten
+- Dashboard-Formeln im Sheet einbauen (Überfällige, bald Fällige, letzte Aufträge)
 - Steuerliche Seite — bewusst zurückgestellt
