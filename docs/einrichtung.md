@@ -295,22 +295,32 @@ Strg+S (oder Cmd+S) — alle Dateien werden gespeichert.
 
 ### A. Formular-Trigger (Prüfbericht bei Einreichung erstellen)
 
-1. Im Script-Editor: links auf **Trigger** klicken (Uhr-Symbol)
-2. „+ Trigger hinzufügen" (unten rechts)
-3. Einstellungen:
-   - Funktion: `beiFormularAbgabe`
-   - Bereitstellung: `Head`
-   - Ereignisquelle: `Aus Tabelle`
-   - Ereignistyp: `Bei Formulareinreichung`
-4. Speichern
-5. Google fragt nach Berechtigungen → „Erweitert" → „Zu [Projektname] wechseln" → Alle akzeptieren
+1. Im Script-Editor: links in der Seitenleiste auf **Trigger** klicken (Wecker-/Uhr-Symbol)
+2. Unten rechts: **„Trigger hinzufügen"** klicken
+3. Im Dialog folgende Dropdowns einstellen:
+   - „Auszuführende Funktion": `beiFormularAbgabe`
+   - „Auszuführende Bereitstellung": (lass den Standardwert stehen, normalerweise „Head" oder es gibt nur eine Option)
+   - „Ereignisquelle auswählen": `Aus Tabelle`
+   - „Ereignistyp auswählen": `Bei Formulareinreichung`
+4. Auf **Speichern** klicken
+5. Google zeigt ein Berechtigungs-Popup:
+   - „Berechtigungen überprüfen" klicken
+   - Deinen Account auswählen
+   - Falls „Google hat diese App nicht überprüft" erscheint: Links unten auf **„Erweitert"** klicken → dann **„Zu [Projektname] wechseln (unsicher)"** klicken
+   - Alle Berechtigungen erlauben
 
 ### B. Erinnerungs-Trigger (tägliche Prüfung)
 
-1. Im Script-Editor: oben die Funktion `triggerEinrichten` auswählen (Dropdown)
-2. Play-Button (▶) klicken
-3. Wieder Berechtigungen akzeptieren falls gefragt
-4. Im Log (Ausführungsprotokoll) sollte stehen: „Täglicher Erinnerungs-Trigger eingerichtet (täglich 8:00 Uhr)."
+1. Im Script-Editor: links in der Seitenleiste auf **Editor** klicken (das `< >` Symbol)
+2. Die Datei `Erinnerungen` öffnen (links unter „Dateien" anklicken)
+3. Im Code die Funktion `triggerEinrichten` suchen (ganz unten in der Datei)
+4. Den Cursor irgendwo in diese Funktion setzen
+5. Oben in der Menüleiste: im **Dropdown neben dem Play-Button** (▶) sollte jetzt `triggerEinrichten` stehen. Falls nicht, das Dropdown öffnen und `triggerEinrichten` auswählen.
+6. Den **Play-Button (▶) „Ausführen"** klicken
+7. Wieder Berechtigungen akzeptieren falls gefragt (gleicher Ablauf wie oben)
+8. Unten im **Ausführungsprotokoll** sollte erscheinen: „Täglicher Erinnerungs-Trigger eingerichtet (täglich 8:00 Uhr)."
+
+> **Hinweis:** Wenn du das Dropdown mit den Funktionen nicht findest — es befindet sich oben in der Toolbar, zwischen dem „Debug"-Button und dem „Ausführungsprotokoll"-Button. Es zeigt den Namen der Funktion an, die beim Klick auf ▶ ausgeführt wird.
 
 ---
 
