@@ -299,7 +299,7 @@ Strg+S (oder Cmd+S) — alle Dateien werden gespeichert.
 2. Unten rechts: **„Trigger hinzufügen"** klicken
 3. Im Dialog folgende Dropdowns einstellen:
    - „Auszuführende Funktion": `beiFormularAbgabe`
-   - „Auszuführende Bereitstellung": (lass den Standardwert stehen, normalerweise „Head" oder es gibt nur eine Option)
+   - „Auszuführende Bereitstellung": `Testbereitstellung`
    - „Ereignisquelle auswählen": `Aus Tabelle`
    - „Ereignistyp auswählen": `Bei Formulareinreichung`
 4. Auf **Speichern** klicken
